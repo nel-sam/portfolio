@@ -627,6 +627,7 @@ career-entry {
 .project-card {
   display: block;
   max-width: 600px;
+  border: 1px solid var(--line);
 }
 
 .project-image {
@@ -701,6 +702,10 @@ career-entry {
   font-size: 0.55rem;
 }
 
+.project-meta, .project-card h3, .project-card>p{
+  padding: 0 1rem;
+}
+
 .project-card h3 {
   margin-bottom: 7px;
   font-size: 1.75rem;
@@ -718,6 +723,7 @@ career-entry {
   display: flex;
   flex-wrap: wrap;
   gap: 18px;
+  padding: 0 1rem 1.5rem;
 }
 
 .store-links a {
