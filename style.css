@@ -733,6 +733,100 @@ career-entry {
   padding-bottom: 4px;
 }
 
+.services-section {
+  padding-top: 123px;
+  padding-bottom: 120px;
+  border-top: 1px solid var(--line);
+}
+
+.services-heading>p {
+  max-width: 520px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.7;
+}
+
+.services-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 57px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-item {
+  flex: 1 1 calc(50% - 10px);
+  min-width: 260px;
+  display: flex;
+}
+
+.service-card {
+  flex: 1;
+  display: flex;
+  font-family: var(--sans);
+  flex-direction: column;
+  gap: 12px;
+  padding: 30px 30px 26px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  transition: border-color 200ms ease, transform 200ms ease;
+}
+
+.service-card:hover,
+.service-card:focus-visible {
+  border-color: var(--ink);
+  transform: translateY(-3px);
+}
+
+.service-arrow {
+  float: right;
+  color: var(--accent);
+  transition: transform 160ms ease;
+}
+
+.service-card:hover .service-arrow {
+  transform: translate(2px, -2px);
+}
+
+.service-card h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.service-card>p:not(.service-rate) {
+  flex: 1;
+  margin: 0;
+  color: #666870;
+  font-size: 0.86rem;
+  line-height: 1.75;
+}
+
+.service-rate {
+  margin: 8px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.service-rate strong {
+  font-family: var(--display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.services-cta {
+  margin-top: 48px;
+}
+
 .contact-section {
   padding-top: 102px;
   padding-bottom: 95px;
@@ -845,6 +939,10 @@ career-entry {
     padding: 7px 8px;
   }
 
+  .site-header nav .nav-services {
+    display: none;
+  }
+
   .hero {
     min-height: auto;
     grid-template-columns: 1fr;
@@ -885,7 +983,8 @@ career-entry {
   .intro-section,
   .people-section,
   .career-section,
-  .work-section {
+  .work-section,
+  .services-section {
     padding-top: 82px;
     padding-bottom: 88px;
   }
@@ -962,6 +1061,18 @@ career-entry {
 
   .project-card>p {
     min-height: 0;
+  }
+
+  .services-list {
+    margin-top: 36px;
+  }
+
+  .service-item {
+    flex-basis: 100%;
+  }
+
+  .service-card {
+    padding: 24px 22px 20px;
   }
 
   .contact-section {
@@ -1538,6 +1649,19 @@ career-entry {
       animation: reveal-up linear both;
       animation-timeline: view();
       animation-range: entry 30% entry 100%;
+    }
+
+    /* Services */
+    .services-heading>p {
+      animation: reveal-right linear both;
+      animation-timeline: view();
+      animation-range: entry 10% entry 90%;
+    }
+
+    .service-card {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 50%;
     }
 
     /* Contact */
