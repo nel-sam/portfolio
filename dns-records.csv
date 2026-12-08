@@ -1,0 +1,5 @@
+Type,Name,Value
+CNAME,gx3lkn3atttavj4hujnm2pwcctz42vd2._domainkey.www.nelsonsamayoa.com,gx3lkn3atttavj4hujnm2pwcctz42vd2.dkim.amazonses.com
+CNAME,qlimkbmmr424nrz7aog2qbrjiertz7vp._domainkey.www.nelsonsamayoa.com,qlimkbmmr424nrz7aog2qbrjiertz7vp.dkim.amazonses.com
+CNAME,qz7xww24bl6fin45yicrrr64rbyyheke._domainkey.www.nelsonsamayoa.com,qz7xww24bl6fin45yicrrr64rbyyheke.dkim.amazonses.com
+TXT,_dmarc.www.nelsonsamayoa.com,"v=DMARC1; p=none;"
