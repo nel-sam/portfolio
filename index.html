@@ -19,11 +19,17 @@
       <span class="wordmark-mark" aria-hidden="true">NS</span>
       <span>Nelson Samayoa</span>
     </a>
-    <nav aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+      aria-label="Open menu">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+    <nav id="site-nav" aria-label="Main navigation">
       <a href="#aboutme">About Me</a>
       <a href="#career">My career</a>
       <a href="#work">Selected work</a>
-      <a class="nav-services" href="#services">Services</a>
+      <a href="#services">Services</a>
       <div class="boxed-links">
         <a class="nav-contact" href="./assets/Nelson Samayoa.pdf" target="_blank">Download my CV <span
             aria-hidden="true">↗</span></a>
@@ -797,6 +803,7 @@
         Samayoa</span>
     </div>
   </footer>
+  <script src="./scripts/nav-menu.js"></script>
   <script src="./web-components/career.js"></script>
   <script src="./web-components/project-card.js"></script>
 </body>

@@ -114,6 +114,44 @@ a:focus-visible {
   gap: 1rem;
 }
 
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 0 10px;
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nav-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.nav-toggle-bar {
+  display: block;
+  height: 2px;
+  background: var(--ink);
+  transition: transform 200ms ease, opacity 200ms ease;
+}
+
+.site-header.nav-open .nav-toggle-bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.site-header.nav-open .nav-toggle-bar:nth-child(2) {
+  opacity: 0;
+}
+
+.site-header.nav-open .nav-toggle-bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
 .hero {
   position: relative;
   overflow: hidden;
@@ -926,21 +964,50 @@ career-entry {
 
   .site-header {
     padding: 0 5%;
+  }
+
+  .nav-toggle {
     display: flex;
-    flex-wrap: wrap;
   }
 
   .site-header nav {
-    gap: clamp(6px, 2vw, 12px);
-    font-size: 0.65rem;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 12px 5% 24px;
+    background: var(--paper);
+    border-bottom: 2px solid var(--ink);
+    font-size: 1rem;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 200ms ease, transform 200ms ease, visibility 0s linear 200ms;
+  }
+
+  .site-header.nav-open nav {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    transition: opacity 200ms ease, transform 200ms ease;
+  }
+
+  .site-header nav>a:not(.nav-contact) {
+    padding: 12px 0.5em;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .site-header .boxed-links {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 14px;
   }
 
   .site-header nav .nav-contact {
-    padding: 7px 8px;
-  }
-
-  .site-header nav .nav-services {
-    display: none;
+    text-align: center;
   }
 
   .hero {
@@ -1105,17 +1172,6 @@ career-entry {
   .site-footer>div {
     gap: 13px;
     font-size: 0.64rem;
-  }
-}
-
-@media (max-width: 390px) {
-  .site-header nav {
-    gap: 5px;
-    font-size: 0.58rem;
-  }
-
-  .site-header nav .nav-contact {
-    padding: 6px;
   }
 }
 
