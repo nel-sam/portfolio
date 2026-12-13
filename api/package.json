@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless contact form endpoint for nelsonsamayoa.com",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@aws-sdk/client-sesv2": "3.1189.0",
+    "@azure/functions": "4.17.1"
+  }
+}

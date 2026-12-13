@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AWS_REGION": "<your-ses-region>",
+    "AWS_ACCESS_KEY_ID": "<your-access-key-id>",
+    "AWS_SECRET_ACCESS_KEY": "<your-secret-access-key>",
+    "CONTACT_SENDER": "contact@<your-verified-domain>",
+    "CONTACT_RECIPIENT": "<your-inbox@example.com>"
+  }
+}

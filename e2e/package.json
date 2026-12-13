@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser tests for nelsonsamayoa.com",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
