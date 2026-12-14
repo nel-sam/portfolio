@@ -3,6 +3,7 @@ const { test, expect } = require("@playwright/test");
 const SECTIONS = [
   { link: "About Me", id: "aboutme" },
   { link: "My career", id: "career" },
+  { link: "Recommendations", id: "recommendations" },
   { link: "Selected work", id: "work" },
   { link: "Services", id: "services" },
   { link: "Get in touch", id: "contact" },
