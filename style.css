@@ -687,6 +687,12 @@ career-entry {
   display: flex;
 }
 
+/* Don't stretch a card when the one beside it is expanded. */
+.recommendation-item:nth-child(odd):has(+ .recommendation-item [aria-expanded="true"]),
+.recommendation-item:has([aria-expanded="true"])+.recommendation-item:nth-child(even) {
+  align-self: flex-start;
+}
+
 .recommendation-card {
   flex: 1;
   display: flex;
