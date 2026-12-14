@@ -32,7 +32,7 @@
   });
 
   // Reset if the viewport grows past the mobile breakpoint.
-  window.matchMedia("(min-width: 721px)").addEventListener("change", (event) => {
+  window.matchMedia("(min-width: 1081px)").addEventListener("change", (event) => {
     if (event.matches) setOpen(false);
   });
 })();

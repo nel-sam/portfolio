@@ -1,12 +1,12 @@
 const { test, expect } = require("@playwright/test");
 
 const SECTIONS = [
-  { link: "About Me", id: "aboutme" },
-  { link: "My career", id: "career" },
-  { link: "Recommendations", id: "recommendations" },
-  { link: "Selected work", id: "work" },
+  { link: "Work", id: "work" },
   { link: "Services", id: "services" },
-  { link: "Get in touch", id: "contact" },
+  { link: "Education", id: "education" },
+  { link: "Career", id: "career" },
+  { link: "Recommendations", id: "recommendations" },
+  { link: "Contact", id: "contact" },
 ];
 
 const isPhone = (testInfo) => testInfo.project.name === "phone";

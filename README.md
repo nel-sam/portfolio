@@ -13,8 +13,9 @@ Browser ── POST /api/contact ──> Azure Function (Node.js) ──> Amazon
 | Path | What it is |
 |---|---|
 | `index.html`, `style.css` | The portfolio page |
-| `web-components/` | Custom elements for the career timeline and project cards |
+| `web-components/` | Custom element for the recommendation cards |
 | `scripts/contact-form.js` | Submits the form and shows the result |
+| `scripts/` (others) | The phone menu, the project demo videos, and the career list |
 | `api/` | The contact function and its tests |
 | `e2e/` | Browser tests for the page |
 | `staticwebapp.config.json` | Sets the function's Node.js version |
