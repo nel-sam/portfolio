@@ -18,7 +18,7 @@ test("jobs open and close, and only the latest starts open on desktop", async ({
 
 test("project demos play in place", async ({ page }) => {
   await page.goto("/");
-  await expect(page.locator(".project-card")).toHaveCount(10);
+  await expect(page.locator(".project-card")).toHaveCount(11);
 
   const demos = page.getByRole("link", { name: "Watch the demo" });
   await expect(demos).toHaveCount(2);
