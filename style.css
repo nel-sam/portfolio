@@ -915,13 +915,9 @@ h3 {
   padding-top: 22px;
 }
 
-/* The repeated name is cut off by the bottom of the page. */
 .footer-name {
   margin-top: 40px;
-}
-
-.footer-name .big-name {
-  height: 0.79em;
+  padding-bottom: 40px;
 }
 
 /* ---------- Small laptops and tablets ---------- */
@@ -1312,10 +1308,6 @@ h3 {
   .footer-row>div {
     justify-content: flex-start;
     padding-top: 12px;
-  }
-
-  .footer-name .big-name {
-    height: 1.66em;
   }
 }
 
