@@ -1,5 +1,12 @@
 {
   "platform": {
     "apiRuntime": "node:22"
-  }
+  },
+  "routes": [
+    {
+      "route": "/assets/Nelson Samayoa.pdf",
+      "redirect": "/assets/NelsonSamayoa.pdf",
+      "statusCode": 301
+    }
+  ]
 }
